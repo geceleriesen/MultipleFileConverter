@@ -1,0 +1,7 @@
+flask
+pillow
+moviepy
+proglog
+pdf2docx
+pymupdf
+python-docx
